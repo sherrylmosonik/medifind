@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* MediFind design tokens: deep navy primary, teal accent, soft grey surfaces */
+@theme {
+  --color-navy-900: #0b1f3a;
+  --color-navy-700: #163a63;
+  --color-teal-600: #0f8a7e;
+  --color-surface: #f4f6f8;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  @apply bg-surface text-navy-900 antialiased;
+}
